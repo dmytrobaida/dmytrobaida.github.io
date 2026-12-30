@@ -25,9 +25,6 @@ jobs:
             - run: yarn install --frozen-lockfile
             - run: yarn build
 
-            - name: Add unlisted db21 Insights pages
-              run: cp -R db21-insights dist/
-
             - name: Upload artifact
               id: upload-artifact
               uses: actions/upload-pages-artifact@v3
