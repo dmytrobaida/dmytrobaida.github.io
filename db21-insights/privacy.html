@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy · db21 Insights</title>
+    <meta
+      name="description"
+      content="How db21 Insights uses read-only Google data, stores your connection and handles disconnection."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <nav aria-label="Main">
+        <a class="brand" href="index.html"
+          ><img width="39" height="39" alt="" src="mark.svg" />db21 Insights</a
+        >
+        <div class="links">
+          <a href="index.html">Home</a
+          ><a href="privacy.html" aria-current="page">Privacy</a
+          ><a href="terms.html">Terms</a>
+        </div>
+      </nav>
+      <main class="copy">
+        <div class="kicker">db21 Insights · 30 December 2026</div>
+        <h1>Privacy policy</h1>
+        <p>
+          Dmytro Baida operates db21 Insights. This policy explains what happens
+          when you connect your Google account and ask the plugin for a report
+          in ChatGPT.
+        </p>
+        <h2>Data the plugin reads</h2>
+        <p>
+          Google asks you to authorize two permissions. They cover properties
+          your Google account can access. Choosing one property for a report
+          leaves the broader Google authorization in place.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Analytics read-only access</strong> lets the plugin
+            list accounts and properties and request GA4 metrics and dimensions,
+            including sessions, traffic sources and landing pages.
+          </li>
+          <li>
+            <strong>Search Console read-only access</strong> lets it list sites
+            and permission levels and request search performance by query, page,
+            country, device or date.
+          </li>
+        </ul>
+        <p>
+          The plugin uses a site-specific ChatGPT user identifier to associate
+          your Google connection with you. It does not need your Google
+          password.
+        </p>
+        <h2>Where the data goes</h2>
+        <p>
+          ChatGPT sends the plugin the parameters needed for your request. The
+          plugin runs on OpenAI Sites and sends report parameters to Google. It
+          returns property information and report results to OpenAI for use in
+          your ChatGPT conversation. Results can include search phrases and full
+          page URLs. Only request information you are authorized to share with
+          ChatGPT.
+        </p>
+        <p>
+          OpenAI processes conversation content under its
+          <a href="https://openai.com/policies/privacy-policy/"
+            >privacy policy</a
+          >
+          and your account or workspace settings. Check your data controls
+          before using sensitive business data.
+        </p>
+        <p>
+          db21 Insights uses Google data to provide the reporting features you
+          request. It does not sell Google data, use it for advertising or build
+          its own training dataset. Its use and transfer of information received
+          from Google APIs are subject to the
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements.
+        </p>
+        <h2>Storage and retention</h2>
+        <p>
+          The plugin encrypts your Google refresh token in OpenAI Sites storage
+          so it can obtain short-lived access tokens when you ask for reports.
+          The connection record stays until you disconnect or replace it. Google
+          may expire or revoke access earlier. Temporary sign-in state is valid
+          for ten minutes and may remain encrypted until the next connection
+          attempt, successful sign-in or disconnection.
+        </p>
+        <p>
+          The plugin does not save report results in its own database. Results
+          may remain in your ChatGPT conversations. Hosting and authentication
+          providers may retain operational records under their own policies.
+        </p>
+        <h2>Disconnect and delete</h2>
+        <ol>
+          <li>
+            Open the
+            <a href="https://db21-google-insights.packedghat256.chatgpt.site/"
+              >private connection page</a
+            >
+            and select <strong>Disconnect</strong> to remove the saved token and
+            pending sign-in state.
+          </li>
+          <li>
+            Remove the app from
+            <a href="https://myaccount.google.com/connections"
+              >Google Account connections</a
+            >
+            to revoke the grant at Google.
+          </li>
+          <li>
+            Delete any conversations you no longer want in ChatGPT.
+            Disconnecting does not delete chat history or original Google
+            reports.
+          </li>
+        </ol>
+        <h2>Contact</h2>
+        <p>
+          Send privacy questions or deletion requests to
+          <a href="https://www.linkedin.com/in/dmytrobaida"
+            >Dmytro Baida on LinkedIn</a
+          >. Please omit credentials, tokens and report data.
+        </p>
+      </main>
+      <footer>
+        <div>© 2026 Dmytro Baida</div>
+        <div class="links">
+          <a href="privacy.html">Privacy policy</a
+          ><a href="terms.html">Terms of service</a
+          ><a href="index.html#support">Support</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

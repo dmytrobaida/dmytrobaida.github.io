@@ -1,0 +1,272 @@
+:root {
+  color-scheme: light;
+  --ink: #102f29;
+  --green: #08493f;
+  --muted: #455f58;
+  --rule: #d1dbd5;
+  --lime: #befb9d;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f8f9f5;
+  color: var(--ink);
+  font:
+    17px/1.58 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+}
+a {
+  color: var(--green);
+  text-underline-offset: 0.22em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #c77320;
+  outline-offset: 4px;
+}
+.wrap {
+  max-width: 1176px;
+  width: 90%;
+  margin: auto;
+}
+nav,
+footer,
+.brand,
+.links,
+.chart-head,
+.metrics,
+.labels {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+nav,
+footer,
+.chart-head,
+.labels {
+  justify-content: space-between;
+}
+nav,
+footer {
+  padding: 26px 0;
+  font-size: 15px;
+}
+nav {
+  border-bottom: 1px solid var(--rule);
+}
+.brand {
+  gap: 11px;
+  color: var(--ink);
+  font-weight: 680;
+  letter-spacing: -0.04em;
+  font-size: 22px;
+  text-decoration: none;
+}
+.links a {
+  text-decoration: none;
+}
+.links a:hover,
+.links a[aria-current] {
+  text-decoration: underline;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 6%;
+  padding: clamp(55px, 7vw, 106px) 0;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  line-height: 1.09;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(44px, 5.2vw, 72px);
+  margin: 19px 0 23px;
+}
+h2 {
+  font-size: clamp(30px, 3.3vw, 46px);
+}
+h3 {
+  font-size: 23px;
+  letter-spacing: -0.03em;
+}
+p {
+  color: var(--muted);
+  text-wrap: pretty;
+}
+.hero p {
+  font-size: 19px;
+  max-width: 47ch;
+}
+.kicker {
+  font:
+    600 12px/1.4 ui-monospace,
+    monospace;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.jump {
+  display: inline-block;
+  margin-top: 26px;
+  font-weight: 600;
+}
+figure {
+  margin: 0;
+  background: var(--green);
+  border-radius: 24px;
+  padding: clamp(22px, 3vw, 39px);
+  color: white;
+}
+figure .kicker {
+  color: var(--lime);
+}
+.chart-head {
+  gap: 12px;
+}
+.metrics {
+  gap: 3px;
+  border: 1px solid #ffffff50;
+  border-radius: 30px;
+  padding: 3px;
+}
+button {
+  border: 0;
+  border-radius: 30px;
+  padding: 7px 14px;
+  font: 500 14px/1.4 system-ui;
+  background: none;
+  color: white;
+  cursor: pointer;
+}
+button[aria-pressed='true'] {
+  background: #f8f9f5;
+  color: var(--green);
+}
+figcaption {
+  margin-top: 28px;
+  color: #e0f3eb;
+  font-size: 15px;
+}
+#total {
+  font-size: 58px;
+  line-height: 1.16;
+  letter-spacing: -0.045em;
+  font-weight: 550;
+  margin-right: 12px;
+}
+#change {
+  color: var(--lime);
+  font-weight: 600;
+}
+#previous,
+.labels {
+  font-size: 14px;
+  color: #c3dbd2;
+}
+#trend {
+  display: block;
+  width: 100%;
+  margin: 18px 0 6px;
+}
+.content {
+  padding: 58px 0;
+  border-top: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 6%;
+}
+.row + .row {
+  padding-top: 26px;
+  margin-top: 26px;
+  border-top: 1px solid var(--rule);
+}
+.row p,
+.copy p {
+  margin-top: 12px;
+}
+.copy {
+  max-width: 740px;
+  margin: 65px auto 90px;
+}
+.copy h1 {
+  font-size: clamp(42px, 6vw, 66px);
+}
+.copy h2 {
+  font-size: 27px;
+  letter-spacing: -0.03em;
+  margin-top: 38px;
+}
+.copy li {
+  margin: 7px 0;
+  color: var(--muted);
+}
+footer {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+}
+@media (max-width: 850px) {
+  .hero,
+  .content {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+  .hero {
+    padding: 48px 0;
+  }
+  .wrap {
+    max-width: 620px;
+  }
+  .content {
+    padding: 40px 0;
+  }
+  nav,
+  footer {
+    gap: 16px;
+  }
+  .links {
+    gap: 16px;
+  }
+  h1 {
+    font-size: clamp(42px, 8vw, 60px);
+  }
+  .copy {
+    margin: 40px auto 60px;
+  }
+}
+@media (max-width: 470px) {
+  .brand {
+    width: 100%;
+  }
+  .hero p {
+    font-size: 17px;
+  }
+  .chart-head {
+    align-items: start;
+    flex-direction: column;
+  }
+  .links {
+    font-size: 14px;
+  }
+  .copy a {
+    overflow-wrap: anywhere;
+  }
+}
